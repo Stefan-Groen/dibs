@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Handoff source material — not part of the app build.
+    "product-plan/**",
   ]),
 ]);
 

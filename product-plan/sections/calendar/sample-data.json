@@ -1,0 +1,180 @@
+{
+  "_meta": {
+    "models": {
+      "calendarDay": "A single day on the calendar, with indicators for whether it has bookings and/or conflicts.",
+      "calendarBooking": "A booking displayed in the calendar's day list, enriched with group info (name, emoji, color).",
+      "group": "Minimal group info needed to color-code and label bookings in the calendar."
+    },
+    "relationships": [
+      "A calendarBooking belongs to a group and a user",
+      "A calendarDay can have many calendarBookings"
+    ]
+  },
+  "currentUser": {
+    "id": "user-1",
+    "name": "Stefan",
+    "email": "stefan@example.com"
+  },
+  "currentMonth": "2026-04",
+  "groups": [
+    { "id": "group-1", "name": "Volkswagen Golf", "emoji": "\ud83d\ude97", "color": "rose" },
+    { "id": "group-2", "name": "Parking Spot #12", "emoji": "\ud83c\udd7f\ufe0f", "color": "sky" },
+    { "id": "group-3", "name": "Equipment Bag", "emoji": "\ud83c\udfd1", "color": "emerald" }
+  ],
+  "bookings": [
+    {
+      "id": "booking-1",
+      "groupId": "group-1",
+      "groupName": "Volkswagen Golf",
+      "groupEmoji": "\ud83d\ude97",
+      "groupColor": "rose",
+      "userId": "user-1",
+      "userName": "Stefan",
+      "date": "2026-04-07",
+      "startTime": "20:00",
+      "endTime": "23:00",
+      "reason": "Hockey training in Arnhem, need to drive there and back",
+      "hasConflict": true
+    },
+    {
+      "id": "booking-2",
+      "groupId": "group-1",
+      "groupName": "Volkswagen Golf",
+      "groupEmoji": "\ud83d\ude97",
+      "groupColor": "rose",
+      "userId": "user-2",
+      "userName": "Lucas",
+      "date": "2026-04-07",
+      "startTime": "18:00",
+      "endTime": "23:00",
+      "reason": "Evening shift at work, no bus available after 22:00",
+      "hasConflict": true
+    },
+    {
+      "id": "booking-3",
+      "groupId": "group-1",
+      "groupName": "Volkswagen Golf",
+      "groupEmoji": "\ud83d\ude97",
+      "groupColor": "rose",
+      "userId": "user-2",
+      "userName": "Lucas",
+      "date": "2026-04-06",
+      "startTime": "20:00",
+      "endTime": "22:00",
+      "reason": "Picking up groceries for the week",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-4",
+      "groupId": "group-1",
+      "groupName": "Volkswagen Golf",
+      "groupEmoji": "\ud83d\ude97",
+      "groupColor": "rose",
+      "userId": "user-1",
+      "userName": "Stefan",
+      "date": "2026-04-08",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "reason": "Drive to the dentist appointment",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-5",
+      "groupId": "group-2",
+      "groupName": "Parking Spot #12",
+      "groupEmoji": "\ud83c\udd7f\ufe0f",
+      "groupColor": "sky",
+      "userId": "user-4",
+      "userName": "Emma",
+      "date": "2026-04-07",
+      "startTime": "08:00",
+      "endTime": "18:00",
+      "reason": "Working from the office, need to park all day",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-6",
+      "groupId": "group-3",
+      "groupName": "Equipment Bag",
+      "groupEmoji": "\ud83c\udfd1",
+      "groupColor": "emerald",
+      "userId": "user-5",
+      "userName": "Daan",
+      "date": "2026-04-10",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "reason": "Thursday evening practice match",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-7",
+      "groupId": "group-1",
+      "groupName": "Volkswagen Golf",
+      "groupEmoji": "\ud83d\ude97",
+      "groupColor": "rose",
+      "userId": "user-1",
+      "userName": "Stefan",
+      "date": "2026-04-12",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "reason": "Day trip to Utrecht with friends",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-8",
+      "groupId": "group-2",
+      "groupName": "Parking Spot #12",
+      "groupEmoji": "\ud83c\udd7f\ufe0f",
+      "groupColor": "sky",
+      "userId": "user-1",
+      "userName": "Stefan",
+      "date": "2026-04-14",
+      "startTime": "07:30",
+      "endTime": "18:00",
+      "reason": "Client meeting downtown, driving in early",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-9",
+      "groupId": "group-3",
+      "groupName": "Equipment Bag",
+      "groupEmoji": "\ud83c\udfd1",
+      "groupColor": "emerald",
+      "userId": "user-7",
+      "userName": "Thijs",
+      "date": "2026-04-14",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "reason": "Coaching the junior team, need the full kit",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-10",
+      "groupId": "group-1",
+      "groupName": "Volkswagen Golf",
+      "groupEmoji": "\ud83d\ude97",
+      "groupColor": "rose",
+      "userId": "user-2",
+      "userName": "Lucas",
+      "date": "2026-04-20",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "reason": "Moving some furniture to the new apartment",
+      "hasConflict": false
+    },
+    {
+      "id": "booking-11",
+      "groupId": "group-1",
+      "groupName": "Volkswagen Golf",
+      "groupEmoji": "\ud83d\ude97",
+      "groupColor": "rose",
+      "userId": "user-1",
+      "userName": "Stefan",
+      "date": "2026-04-20",
+      "startTime": "11:00",
+      "endTime": "15:00",
+      "reason": "Weekend hockey tournament in Nijmegen",
+      "hasConflict": true
+    }
+  ]
+}
